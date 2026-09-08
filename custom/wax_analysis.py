@@ -1,6 +1,6 @@
 """
 @cross-cutting
-@module waxsupply.wax_analysis
+@module waxsupply.custom.wax_analysis
 @tags @xc:bindings
 
 wax-1 analysis — catalog wax sources, filter to hydroponic-feasible

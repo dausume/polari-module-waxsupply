@@ -3,7 +3,7 @@ Selftest — wax-1: bio wax source catalog, hydroponic filter, use ranking,
 yield.
 
 Run from polari-framework/:
-    python3 -m waxsupply.selftest_wax
+    python3 -m waxsupply.wax_selftest
 
 Covers: catalog resolves material links; the hydroponic filter drops the
 not-easily-grown palm (carnauba is 'hard') and keeps shrub/byproduct
@@ -14,7 +14,7 @@ scales with units + years; honest refusals.
 
 from types import SimpleNamespace
 
-from waxsupply.wax_analysis import (
+from waxsupply.custom.wax_analysis import (
     hydroponic_wax_sources, wax_catalog, wax_for_use, wax_yield,
 )
 from waxsupply.wax_seed import SEED_WAX_SOURCES
